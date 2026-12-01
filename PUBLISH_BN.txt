@@ -1,0 +1,38 @@
+জন্মদিনের ওয়েবসাইট — ছবি ও ভিডিওসহ আপডেট
+
+এই প্যাকেজে আছে:
+- ১৭টি আলাদা ছবি (আগের ৯টি + নতুন ZIP থেকে ৮টি নতুন ছবি)
+- ১টি MP4 ভিডিও
+- আপডেট করা index.html
+- GitHub Pages deployment workflow
+
+একটি নতুন ZIP ছবিটি আগের আপলোড করা pink-flower ছবির সঙ্গে একই/প্রায় একই ছিল। সেটি gallery-তে দ্বিতীয়বার যোগ করা হয়নি।
+
+GitHub-এ প্রকাশ করার ধাপ
+
+১) এই repository খুলুন:
+https://github.com/plabonbarua75/BirthdayWebsite
+
+২) main branch-এর root-এ থাকা index.html-টি এই প্যাকেজের index.html দিয়ে replace করুন।
+
+৩) repository-তে photos নামে folder খুলুন। না থাকলে Add file → Create new file দিয়ে photos/.gitkeep তৈরি করে commit করুন।
+
+৪) এই প্যাকেজের photos folder-এর সব ফাইল upload করুন:
+- hero.jpg, baby.png
+- 01.jpg থেকে 15.jpg
+- reel1.mp4
+
+সব filename ঠিক একই রাখবেন। index.html-এর CONFIG এই নামগুলোই ব্যবহার করে।
+
+৫) .github/workflows/static.yml ফাইলটি প্যাকেজে আছে। আপনার repository-তে একই workflow আগে থেকেই থাকলে আবার upload করার প্রয়োজন নেই। না থাকলে .github/workflows/static.yml path-এ upload করুন।
+
+৬) সব পরিবর্তন main branch-এ commit করুন।
+
+৭) Actions tab-এ deployment সফল হওয়া পর্যন্ত অপেক্ষা করুন। এরপর Incognito/Private browser-এ খুলে পরীক্ষা করুন:
+https://plabonbarua75.github.io/BirthdayWebsite/
+
+গুরুত্বপূর্ণ:
+- GitHub Pages static hosting; website-এর Customize/Bulk Upload দিয়ে নতুন media বেছে নিলে তা শুধু ওই device-এ preview হয়।
+- সবার জন্য নতুন ছবি/ভিডিও প্রকাশ করতে হলে repository-এর photos folder-এ upload করে commit করতে হবে।
+- পুরোনো local gallery থাকলেও নতুন public ছবিগুলো gallery-তে merge হবে।
+- ভিডিওটি MP4/H.264 format-এ আছে; public দেখাতে photos/reel1.mp4 path অপরিবর্তিত রাখুন।
